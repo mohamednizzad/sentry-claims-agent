@@ -1,0 +1,7 @@
+# Tested together on Python 3.13 (Dec 26, 2026)
+sentry-sdk==3.1.0
+mcp==2.4.1
+google-genai==3.12.0
+openai==3.76.1
+python-dotenv==1.2.5
+pytest==9.2.0

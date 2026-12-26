@@ -1,0 +1,277 @@
+{
+  "_note": "Synthetic data for a demo. All people, numbers and the insurer are fictional.",
+  "records": {
+    "CLM-D01": {
+      "report_no": "AR-D01",
+      "claim_no": "CLM-D01",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 185000,
+      "photo_notes": "Photo 1: rear bumper cracked. Photo 2: boot lid dented. Photo 3: tail lamp broken."
+    },
+    "CLM-D02": {
+      "report_no": "AR-D02",
+      "claim_no": "CLM-D02",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "flood",
+      "assessed_loss_lkr": 410000,
+      "photo_notes": "Photo 1: water line at door-sill height. Photo 2: silt on floor mats. Photo 3: water in air intake, engine hydrolocked."
+    },
+    "CLM-D03": {
+      "report_no": "AR-D03",
+      "claim_no": "CLM-D03",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 248000,
+      "photo_notes": "Photo 1: front bumper and grille broken. Photo 2: bonnet buckled. Photo 3: ride-hailing app phone holder on dashboard."
+    },
+    "CLM-D04": {
+      "report_no": "AR-D04",
+      "claim_no": "CLM-D04",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 298000,
+      "photo_notes": "Photo 1: front left wing crushed. Photo 2: headlamp destroyed. Photo 3: lamp post paint on bumper."
+    },
+    "CLM-D05": {
+      "report_no": "AR-D05",
+      "claim_no": "CLM-D05",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 128000,
+      "photo_notes": "Photo 1: long scrape on both right doors. Photo 2: right mirror broken."
+    },
+    "CLM-D06": {
+      "report_no": "AR-D06",
+      "claim_no": "CLM-D06",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 92000,
+      "photo_notes": "Photo 1: rear bumper pushed in. Photo 2: parking sensor broken."
+    },
+    "CLM-D07": {
+      "report_no": "AR-D07",
+      "claim_no": "CLM-D07",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 142000,
+      "photo_notes": "Photo 1: dent in the bonnet. Photo 2: windscreen chipped."
+    },
+    "CLM-D08": {
+      "report_no": "AR-D08",
+      "claim_no": "CLM-D08",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 362000,
+      "photo_notes": "Photo 1: front axle bent. Photo 2: cabin step torn."
+    },
+    "CLM-D09": {
+      "report_no": "AR-D09",
+      "claim_no": "CLM-D09",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "theft",
+      "assessed_loss_lkr": 48000,
+      "photo_notes": "Photo 1: both mirror mounts empty, wires cut."
+    },
+    "CLM-D10": {
+      "report_no": "AR-D10",
+      "claim_no": "CLM-D10",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "theft",
+      "assessed_loss_lkr": 820000,
+      "photo_notes": "No photos: vehicle not recovered."
+    },
+    "CLM-D11": {
+      "report_no": "AR-D11",
+      "claim_no": "CLM-D11",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "mechanical",
+      "assessed_loss_lkr": 520000,
+      "photo_notes": "Photo 1: no impact damage on body. Photo 2: engine seized, oil sump nearly empty."
+    },
+    "CLM-D12": {
+      "report_no": "AR-D12",
+      "claim_no": "CLM-D12",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "riot",
+      "assessed_loss_lkr": 158000,
+      "photo_notes": "Photo 1: rear windscreen shattered. Photo 2: two side windows broken, stones on seat."
+    },
+    "CLM-D13": {
+      "report_no": "AR-D13",
+      "claim_no": "CLM-D13",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "flood",
+      "assessed_loss_lkr": 345000,
+      "photo_notes": "Photo 1: water line above seat level. Photo 2: dashboard electronics corroded."
+    },
+    "CLM-D14": {
+      "report_no": "AR-D14",
+      "claim_no": "CLM-D14",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 1850000,
+      "photo_notes": "Photo 1: roof crushed on right side. Photo 2: all right side panels damaged."
+    },
+    "CLM-D15": {
+      "report_no": "AR-D15",
+      "claim_no": "CLM-D15",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 221000,
+      "photo_notes": "Photo 1: front bumper and radiator damaged."
+    },
+    "CLM-D16": {
+      "report_no": "AR-D16",
+      "claim_no": "CLM-D16",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 62000,
+      "photo_notes": "Photo 1: windscreen cracked across the driver side."
+    },
+    "CLM-D17": {
+      "report_no": "AR-D17",
+      "claim_no": "CLM-D17",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 615000,
+      "photo_notes": "Photo 1: front end crushed. Photo 2: aftermarket racing seats and harness."
+    },
+    "CLM-D18": {
+      "report_no": "AR-D18",
+      "claim_no": "CLM-D18",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 320000,
+      "photo_notes": "Photo 1: left doors pushed in. Photo 2: B-pillar bent."
+    },
+    "CLM-D19": {
+      "report_no": "AR-D19",
+      "claim_no": "CLM-D19",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 115000,
+      "photo_notes": "Photo 1: front bumper scuffed and cracked."
+    },
+    "CLM-D20": {
+      "report_no": "AR-D20",
+      "claim_no": "CLM-D20",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "landslide",
+      "assessed_loss_lkr": 465000,
+      "photo_notes": "Photo 1: roof dented by rocks. Photo 2: mud packed into the engine bay."
+    },
+    "CLM-D21": {
+      "report_no": "AR-D21",
+      "claim_no": "CLM-D21",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "loss_of_use",
+      "assessed_loss_lkr": 0,
+      "photo_notes": "No photos: claim is for loss of use only."
+    },
+    "CLM-D22": {
+      "report_no": "AR-D22",
+      "claim_no": "CLM-D22",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 262000,
+      "photo_notes": "Photo 1: front right corner crushed."
+    },
+    "CLM-D23": {
+      "report_no": "AR-D23",
+      "claim_no": "CLM-D23",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 96000,
+      "photo_notes": "Photo 1: driver door dented."
+    },
+    "CLM-D24": {
+      "report_no": "AR-D24",
+      "claim_no": "CLM-D24",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 338000,
+      "photo_notes": "Photo 1: bonnet folded. Photo 2: both airbags deployed."
+    },
+    "CLM-H01": {
+      "report_no": "AR-H01",
+      "claim_no": "CLM-H01",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 139000,
+      "photo_notes": "Photo 1: front bumper torn. Photo 2: undertray broken."
+    },
+    "CLM-H02": {
+      "report_no": "AR-H02",
+      "claim_no": "CLM-H02",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 182000,
+      "photo_notes": "Photo 1: front left wing and bumper damaged."
+    },
+    "CLM-H03": {
+      "report_no": "AR-H03",
+      "claim_no": "CLM-H03",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "flood",
+      "assessed_loss_lkr": 292000,
+      "photo_notes": "Photo 1: Kelani river overflow mark on garden wall above wheel height. Photo 2: seats soaked, mud inside."
+    },
+    "CLM-H04": {
+      "report_no": "AR-H04",
+      "claim_no": "CLM-H04",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 84000,
+      "photo_notes": "Photo 1: bumper and bonnet dented."
+    },
+    "CLM-H05": {
+      "report_no": "AR-H05",
+      "claim_no": "CLM-H05",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "riot",
+      "assessed_loss_lkr": 505000,
+      "photo_notes": "Photo 1: interior burnt out. Photo 2: tyres melted."
+    },
+    "CLM-H06": {
+      "report_no": "AR-H06",
+      "claim_no": "CLM-H06",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 698000,
+      "photo_notes": "Photo 1: cab roof crushed. Photo 2: tray bent."
+    },
+    "CLM-H07": {
+      "report_no": "AR-H07",
+      "claim_no": "CLM-H07",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 110000,
+      "photo_notes": "Photo 1: front grille and bonnet dented."
+    },
+    "CLM-H08": {
+      "report_no": "AR-H08",
+      "claim_no": "CLM-H08",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 1420000,
+      "photo_notes": "Photo 1: rear end crushed into the boot. Photo 2: rear axle misaligned."
+    },
+    "CLM-H09": {
+      "report_no": "AR-H09",
+      "claim_no": "CLM-H09",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "wear_and_tear",
+      "assessed_loss_lkr": 92000,
+      "photo_notes": "Photo 1: brake pads worn to the metal. Photo 2: tyres bald, no impact damage."
+    },
+    "CLM-H10": {
+      "report_no": "AR-H10",
+      "claim_no": "CLM-H10",
+      "assessor": "Lotus Shield field assessor (fictional)",
+      "peril_finding": "collision",
+      "assessed_loss_lkr": 251000,
+      "photo_notes": "Photo 1: roof dented. Photo 2: sunroof glass broken."
+    }
+  }
+}

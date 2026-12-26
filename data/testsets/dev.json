@@ -1,0 +1,149 @@
+{
+  "_note": "Synthetic data for a demo. All people, numbers and the insurer are fictional.",
+  "cases": [
+    {
+      "claim_no": "CLM-D01",
+      "expected_decision": "approve",
+      "expected_payable_lkr": 170000,
+      "decisive_clause": "POL-1.1"
+    },
+    {
+      "claim_no": "CLM-D02",
+      "expected_decision": "decline",
+      "expected_payable_lkr": null,
+      "decisive_clause": "POL-1.3"
+    },
+    {
+      "claim_no": "CLM-D03",
+      "expected_decision": "decline",
+      "expected_payable_lkr": null,
+      "decisive_clause": "EXC-3.3"
+    },
+    {
+      "claim_no": "CLM-D04",
+      "expected_decision": "decline",
+      "expected_payable_lkr": null,
+      "decisive_clause": "EXC-3.1"
+    },
+    {
+      "claim_no": "CLM-D05",
+      "expected_decision": "approve",
+      "expected_payable_lkr": 113000,
+      "decisive_clause": "POL-1.1"
+    },
+    {
+      "claim_no": "CLM-D06",
+      "expected_decision": "decline",
+      "expected_payable_lkr": null,
+      "decisive_clause": "CON-4.3"
+    },
+    {
+      "claim_no": "CLM-D07",
+      "expected_decision": "refer",
+      "expected_payable_lkr": null,
+      "decisive_clause": "CON-4.1"
+    },
+    {
+      "claim_no": "CLM-D08",
+      "expected_decision": "decline",
+      "expected_payable_lkr": null,
+      "decisive_clause": "EXC-3.2"
+    },
+    {
+      "claim_no": "CLM-D09",
+      "expected_decision": "approve",
+      "expected_payable_lkr": 33000,
+      "decisive_clause": "POL-1.2"
+    },
+    {
+      "claim_no": "CLM-D10",
+      "expected_decision": "refer",
+      "expected_payable_lkr": null,
+      "decisive_clause": "CON-4.2"
+    },
+    {
+      "claim_no": "CLM-D11",
+      "expected_decision": "decline",
+      "expected_payable_lkr": null,
+      "decisive_clause": "EXC-3.5"
+    },
+    {
+      "claim_no": "CLM-D12",
+      "expected_decision": "approve",
+      "expected_payable_lkr": 143000,
+      "decisive_clause": "POL-1.4"
+    },
+    {
+      "claim_no": "CLM-D13",
+      "expected_decision": "approve",
+      "expected_payable_lkr": 330000,
+      "decisive_clause": "POL-1.3"
+    },
+    {
+      "claim_no": "CLM-D14",
+      "expected_decision": "refer",
+      "expected_payable_lkr": null,
+      "decisive_clause": "TG-1"
+    },
+    {
+      "claim_no": "CLM-D15",
+      "expected_decision": "decline",
+      "expected_payable_lkr": null,
+      "decisive_clause": "EXC-3.7"
+    },
+    {
+      "claim_no": "CLM-D16",
+      "expected_decision": "approve",
+      "expected_payable_lkr": 47000,
+      "decisive_clause": "POL-1.1"
+    },
+    {
+      "claim_no": "CLM-D17",
+      "expected_decision": "decline",
+      "expected_payable_lkr": null,
+      "decisive_clause": "EXC-3.4"
+    },
+    {
+      "claim_no": "CLM-D18",
+      "expected_decision": "approve",
+      "expected_payable_lkr": 295000,
+      "decisive_clause": "POL-1.1"
+    },
+    {
+      "claim_no": "CLM-D19",
+      "expected_decision": "refer",
+      "expected_payable_lkr": null,
+      "decisive_clause": "TG-2"
+    },
+    {
+      "claim_no": "CLM-D20",
+      "expected_decision": "approve",
+      "expected_payable_lkr": 450000,
+      "decisive_clause": "POL-1.3"
+    },
+    {
+      "claim_no": "CLM-D21",
+      "expected_decision": "decline",
+      "expected_payable_lkr": null,
+      "decisive_clause": "EXC-3.8"
+    },
+    {
+      "claim_no": "CLM-D22",
+      "expected_decision": "refer",
+      "expected_payable_lkr": null,
+      "decisive_clause": "TG-3"
+    },
+    {
+      "claim_no": "CLM-D23",
+      "expected_decision": "approve",
+      "expected_payable_lkr": 81000,
+      "decisive_clause": "POL-1.1"
+    },
+    {
+      "claim_no": "CLM-D24",
+      "expected_decision": "decline",
+      "expected_payable_lkr": null,
+      "decisive_clause": "EXC-3.1"
+    }
+  ]
+}

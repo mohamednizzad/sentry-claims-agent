@@ -1,0 +1,17 @@
+@echo off
+rem Keeps every cache and temp file inside the project folder, not on drive C.
+set "TOOLS=%ROOT%\.tools"
+if not exist "%TOOLS%" mkdir "%TOOLS%"
+if not exist "%TOOLS%\tmp" mkdir "%TOOLS%\tmp"
+set "UV_CACHE_DIR=%TOOLS%\uv-cache"
+set "UV_PYTHON_INSTALL_DIR=%TOOLS%\python"
+set "UV_PYTHON_BIN_DIR=%TOOLS%\python-bin"
+set "UV_TOOL_DIR=%TOOLS%\uv-tools"
+set "UV_PYTHON_INSTALL_REGISTRY=0"
+set "UV_NO_MODIFY_PATH=1"
+set "PIP_CACHE_DIR=%TOOLS%\pip-cache"
+set "PYTHONPYCACHEPREFIX=%TOOLS%\pycache"
+set "TEMP=%TOOLS%\tmp"
+set "TMP=%TOOLS%\tmp"
+set "PYTHONIOENCODING=utf-8"
+set "SENTRY_AGENT_HINTS=0"
