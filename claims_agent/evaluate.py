@@ -20,6 +20,7 @@ from datetime import datetime
 import sentry_sdk
 
 from . import data_store
+from .breakdown import breakdown, to_markdown as breakdown_markdown
 from .agent import triage
 from .config import RESULTS_DIR, load_settings
 from .llm import _Pacer
@@ -88,7 +89,7 @@ def to_markdown(s: dict, rows: list[dict]) -> str:
     for r in rows:
         lines.append(f"| {r['claim_no']} | {r['expected_decision']} | {r['decision_model']} | {r['decision']} | "
                      f"{r['payable_lkr']} | {len(r['ungrounded'])} | {len(r['tools'])} | {r['trace_id']} |")
-    return "\n".join(lines) + "\n"
+    return "\n".join(lines) + "\n\n" + breakdown_markdown(breakdown(rows))
 
 
 async def main_async(version: str, set_name: str, limit: int | None, only: list[str] | None) -> dict:
@@ -120,6 +121,7 @@ async def main_async(version: str, set_name: str, limit: int | None, only: list[
                   f"tokens={out['input_tokens'] + out['output_tokens']} {out['latency_s']}s")
     summary = summarise(rows, settings, version, set_name)
     summary["run_id"] = run_id
+    summary["by_category"] = breakdown(rows)
     (RESULTS_DIR / f"{run_id}.summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     (RESULTS_DIR / f"{run_id}.md").write_text(to_markdown(summary, rows), encoding="utf-8")
     sentry_sdk.flush(timeout=10)
