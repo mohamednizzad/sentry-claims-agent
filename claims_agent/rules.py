@@ -28,6 +28,12 @@ def normalize_plate(raw: str) -> str:
     return f"{m.group(1)}-{m.group(2)}"
 
 
+def plate_is_readable(raw: str) -> bool:
+    """True when the plate matches a format we know, so a miss really means 'no report'."""
+    s = " ".join(raw.strip().upper().split())
+    return _PLATE.match(s) is not None
+
+
 def find_police_report(vehicle_no: str, normalize: bool) -> dict | None:
     key = normalize_plate(vehicle_no) if normalize else vehicle_no
     for rec in data_store.police_reports().values():
@@ -95,6 +101,9 @@ def evaluate(claim_no: str) -> dict:
             f"Notified after {notice} days.")
     if form["claim_type"] == "theft" and not police:
         hit(refers, "theft_without_police_report", "CON-4.2", [f"{cf}:claim_type"], "No police report on file.")
+    if not police and not plate_is_readable(form["vehicle_no"]):
+        hit(refers, "vehicle_no_unreadable", "TG-2", [f"{cf}:vehicle_no"],
+            "Vehicle number is in a format the police index lookup can't read.")
     if form["chassis_no"] != sched["chassis_no"]:
         hit(refers, "chassis_mismatch", "TG-2", [f"{cf}:chassis_no", f"{sc}:chassis_no"], "Chassis numbers differ.")
     if police and police["investigation_status"] == "pending":

@@ -100,7 +100,19 @@ if TOOLSET in ("v2", "v3"):
         _mark(**{"claims.lookup.vehicle_no_normalised": normalise,
                  "claims.lookup.key": rules.normalize_plate(vehicle_no) if normalise else vehicle_no})
         prefix = f"POL:{rec['report_no']}" if rec else ""
-        return _record(prefix, rec, "police_report")
+        out = _record(prefix, rec, "police_report")
+        if normalise:
+            if rec:
+                status = "found"
+            elif rules.plate_is_readable(vehicle_no):
+                status = "not_found"
+            else:
+                status = "invalid_format"
+            out.update({"raw_plate": vehicle_no,
+                        "normalized_plate": rules.normalize_plate(vehicle_no),
+                        "lookup_status": status})
+            _mark(**{"claims.lookup.status": status})
+        return out
 
     @mcp.tool()
     def get_assessor_report(claim_no: str) -> dict:
